@@ -1,20 +1,10 @@
-## What I build
+Problems I had, and what I did about them.
 
-Small Android apps that keep data on the phone.
+- WhatsApp media took up space. [ChatSweep](https://github.com/hammer1900/chatsweep) clears it.
+- I wanted to track time away from bad habits. [unhook](https://github.com/hammer1900/unhook) records it.
+- I wanted a minimal phone. [I am writing down how](https://github.com/hammer1900/minimalist-android-journey).
+- Some jobs needed [scripts](https://github.com/hammer1900/til-cookbook): video clips, wireless scrcpy, keyboard sounds.
 
-- **[ChatSweep](https://github.com/hammer1900/chatsweep)** — a WhatsApp media
-  cleaner: an X-ray of where the space went, a one-file-at-a-time deck where a
-  keep is a 90-day lease, and a three-day quarantine. GPL-3.0-or-later, no
-  internet permission.
-- **[unhook](https://github.com/hammer1900/unhook)** — a quiet record of the
-  habits you are stepping away from, in one local log. GPL-3.0-or-later, no
-  internet permission.
+Broken? Open an issue on its repository.
 
-## Help wanted
-
-Android testers, especially API 26–28 and API 35–36. Kotlin/Android review, and
-security review of the open findings in ChatSweep's
-[`docs/security.md`](https://github.com/hammer1900/chatsweep/blob/main/docs/security.md).
-Open an issue on the repo you want to help with.
-
-Not affiliated with WhatsApp or Meta. unhook is a record, not medical advice.
+ChatSweep and unhook are free, GPL-3.0-or-later, with no internet permission. ChatSweep is built on [CleanSweep](https://github.com/loopotto/CleanSweep) by LoopOtto and is not affiliated with WhatsApp or Meta. unhook is a record, not medical advice.
